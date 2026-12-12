@@ -8,7 +8,7 @@ const knives = [
     image: "./images/carbonblackened.jpg",
     category: "hunting",
     link: "https://docs.google.com/forms/d/e/1FAIpQLSdz1-XIVMojkicLcM5Kxq2DZI5es_InHvXyFyVdGvK5YvvFuA/viewform?usp=header",
-    inStock: true,
+    inStock: false,
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ const knives = [
     image: "./images/carbonstonewashed.jpg",
     category: "hunting",
     link: "https://docs.google.com/forms/d/e/1FAIpQLSdz1-XIVMojkicLcM5Kxq2DZI5es_InHvXyFyVdGvK5YvvFuA/viewform?usp=header",
-    inStock: true,
+    inStock: false,
   },
   {
     id: 3,
